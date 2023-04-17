@@ -1,1 +1,18 @@
-Welcome to the ZeroQL wiki!
+🚀 Welcome to ZeroQL, a high-performance C#-friendly GraphQL client! 🎉
+
+ZeroQL makes it easy to perform queries and mutations with Linq-like syntax. Unlike other GraphQL clients, ZeroQL doesn't require Reflection.Emit or expressions, which means the runtime provides performance very close to a raw HTTP call.
+
+Here's a quick rundown of what ZeroQL can do at the moment:
+- [x] Bootstrap schema.graphql file from graphql endpoint
+- [x] Bootstrap client from schema.graphql file
+- [x] Support for queries and mutations
+    - [x] ["Lambda" like syntax](#graphql-lambda-syntax)
+    - [x] ["Request" like syntax](#graphql-request-syntax)
+- [ ] Support for subscriptions
+- [x] [Support for fragments](https://github.com/byme8/ZeroQL/tree/main/docs.fragments.md)
+- [x] [Support for interfaces](#interfaces)
+- [x] [Support for unions](#unions)
+- [x] [Support for file uploads](#file-upload)
+- [x] [Support for persisted queries](#persisted-queries)
+- [ ] Support for @defer
+- [ ] Support for @stream
