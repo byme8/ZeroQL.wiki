@@ -1,9 +1,9 @@
 - Initial setup
-- Queries and mutations
-    - ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-lambda-syntax)
-    - ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-request-syntax)
-- [Fragments](https://github.com/byme8/ZeroQL/wiki/2.-Fragments)
-- [Interfaces](https://github.com/byme8/ZeroQL/wiki/3.-Interfaces)
-- [Unions](https://github.com/byme8/ZeroQL/wiki/4.-Unions)
-- [File uploads](https://github.com/byme8/ZeroQL/wiki/5.-File-upload)
-- [Persisted queries](https://github.com/byme8/ZeroQL/wiki/6.-Persisted-queries)
+- [Queries and mutations](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations)
+    - ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-lambda-syntax)
+    - ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-request-syntax)
+- [Fragments](https://github.com/byme8/ZeroQL/wiki/Fragments)
+- [Interfaces](https://github.com/byme8/ZeroQL/wiki/Interfaces)
+- [Unions](https://github.com/byme8/ZeroQL/wiki/Unions)
+- [File uploads](https://github.com/byme8/ZeroQL/wiki/File-upload)
+- [Persisted queries](https://github.com/byme8/ZeroQL/wiki/Persisted-queries)
