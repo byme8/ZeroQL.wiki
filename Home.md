@@ -2,17 +2,13 @@
 
 ZeroQL makes it easy to perform queries and mutations with Linq-like syntax. Unlike other GraphQL clients, ZeroQL doesn't require Reflection.Emit or expressions, which means the runtime provides performance very close to a raw HTTP call.
 
-Here's a quick rundown of what ZeroQL can do at the moment:
-- [x] Bootstrap schema.graphql file from graphql endpoint
-- [x] Bootstrap client from schema.graphql file
-- [x] Support for queries and mutations
-    - [x] ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-lambda-syntax)
-    - [x] ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-request-syntax)
-- [ ] Support for subscriptions
-- [x] [Support for fragments](https://github.com/byme8/ZeroQL/wiki/2.-Fragments)
-- [x] [Support for interfaces](https://github.com/byme8/ZeroQL/wiki/3.-Interfaces)
-- [x] [Support for unions](https://github.com/byme8/ZeroQL/wiki/4.-Unions)
-- [x] [Support for file uploads](https://github.com/byme8/ZeroQL/wiki/5.-File-upload)
-- [x] [Support for persisted queries](https://github.com/byme8/ZeroQL/wiki/6.-Persisted-queries)
-- [ ] Support for @defer
+- [Initial setup](https://github.com/byme8/ZeroQL/wiki/Initail-setup)
+- [Queries and mutations](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations)
+    - ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-lambda-syntax)
+    - ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-request-syntax)
+- [Fragments](https://github.com/byme8/ZeroQL/wiki/Fragments)
+- [Interfaces](https://github.com/byme8/ZeroQL/wiki/Interfaces)
+- [Unions](https://github.com/byme8/ZeroQL/wiki/Unions)
+- [File uploads](https://github.com/byme8/ZeroQL/wiki/File-upload)
+- [Persisted queries](https://github.com/byme8/ZeroQL/wiki/Persisted-queries)
 - [ ] Support for @stream
