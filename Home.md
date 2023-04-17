@@ -6,8 +6,8 @@ Here's a quick rundown of what ZeroQL can do at the moment:
 - [x] Bootstrap schema.graphql file from graphql endpoint
 - [x] Bootstrap client from schema.graphql file
 - [x] Support for queries and mutations
-    - [x] ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/Executing-a-query#graphql-lambda-syntax)
-    - [x] ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/Executing-a-query#graphql-request-syntax)
+    - [x] ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-lambda-syntax)
+    - [x] ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-request-syntax)
 - [ ] Support for subscriptions
 - [x] [Support for fragments](https://github.com/byme8/ZeroQL/wiki/Fragments)
 - [x] [Support for interfaces](#interfaces)
