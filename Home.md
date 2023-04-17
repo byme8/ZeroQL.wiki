@@ -10,7 +10,7 @@ Here's a quick rundown of what ZeroQL can do at the moment:
     - [x] ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/1.-Executing-a-query#graphql-request-syntax)
 - [ ] Support for subscriptions
 - [x] [Support for fragments](https://github.com/byme8/ZeroQL/wiki/2.-Fragments)
-- [x] [Support for interfaces](#interfaces)
+- [x] [Support for interfaces](https://github.com/byme8/ZeroQL/wiki/3.-Interfaces)
 - [x] [Support for unions](#unions)
 - [x] [Support for file uploads](#file-upload)
 - [x] [Support for persisted queries](#persisted-queries)
