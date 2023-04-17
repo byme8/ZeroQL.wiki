@@ -11,4 +11,3 @@ ZeroQL makes it easy to perform queries and mutations with Linq-like syntax. Unl
 - [Unions](https://github.com/byme8/ZeroQL/wiki/Unions)
 - [File uploads](https://github.com/byme8/ZeroQL/wiki/File-upload)
 - [Persisted queries](https://github.com/byme8/ZeroQL/wiki/Persisted-queries)
-- [ ] Support for @stream
