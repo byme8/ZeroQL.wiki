@@ -11,7 +11,7 @@ Here's a quick rundown of what ZeroQL can do at the moment:
 - [ ] Support for subscriptions
 - [x] [Support for fragments](https://github.com/byme8/ZeroQL/wiki/2.-Fragments)
 - [x] [Support for interfaces](https://github.com/byme8/ZeroQL/wiki/3.-Interfaces)
-- [x] [Support for unions](#unions)
+- [x] [Support for unions](https://github.com/byme8/ZeroQL/wiki/4.-Unions)
 - [x] [Support for file uploads](#file-upload)
 - [x] [Support for persisted queries](#persisted-queries)
 - [ ] Support for @defer
