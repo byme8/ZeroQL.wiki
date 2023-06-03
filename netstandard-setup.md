@@ -29,10 +29,11 @@ dotnet zeroql generate -c ./zeroql.json
 Next, open the QLClient.csproj file in your IDE. You may encounter some compilation errors due to issues in Generate/GraphQL.g.cs.
 
 To resolve these errors:
-    1. Open the csproj file in a text editor and add the line <LangVersion>latestmajor</LangVersion> within the first PropertyGroup section. This action should eliminate most of the errors, except for one - the missing ModuleInitializer class.
 
-    2. Open the zeroql.json file and insert the option "netstandardCompatibility": true.
+1. Open the csproj file in a text editor and add the line <LangVersion>latestmajor</LangVersion> within the first PropertyGroup section. This action should eliminate most of the errors, except for one - the missing ModuleInitializer class.
 
-    3. Regenerate the client using the following command:
+2. Open the zeroql.json file and insert the option "netstandardCompatibility": true.
+
+3. Regenerate the client using the following command:
 
 With this, all the compilation errors should be resolved, and you should be able to use ZeroQL. This setup process has been successfully tested with .NET Framework and Xamarin applications.
