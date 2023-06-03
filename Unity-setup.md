@@ -1,6 +1,6 @@
 1. Create assembly definition and set name and root namespace. We need it because 'Assembly-CSharp' is not a valid namespace, and later on, the generation will fail.
-[[https://github.com/byme8/ZeroQL/wiki/blob/master/assets/unity/assembly-definition.png]]
-[[https://github.com/byme8/ZeroQL/wiki/blob/master/assets/unity/set-name-and-root-namespace.png]]
+[https://github.com/byme8/ZeroQL/wiki/assets/unity/assembly-definition.png]
+[https://github.com/byme8/ZeroQL/wiki/assets/unity/set-name-and-root-namespace.png]
 
 1. Open the Unity project root folder. Open terminal there. Then create netstandard2.1 library and add ZeroQL to it:
 ``` bash
