@@ -1,5 +1,5 @@
 - [Initial setup](https://github.com/byme8/ZeroQL/wiki/Initial-setup)
-    - [Netstandard setup](https://github.com/byme8/ZeroQL/wiki/netstandard-setup.md)
+    - [Netstandard setup](https://github.com/byme8/ZeroQL/wiki/netstandard-setup)
     - [Unity setup](https://github.com/byme8/ZeroQL/wiki/Unity-setup)
 - [Queries and mutations](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations)
     - ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-lambda-syntax)
