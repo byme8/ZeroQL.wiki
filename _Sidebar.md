@@ -1,5 +1,5 @@
 - [Initial setup](https://github.com/byme8/ZeroQL/wiki/Initial-setup)
-  - [Unity setup](https://github.com/byme8/ZeroQL/wiki/Unity-setup)
+    - [Unity setup](https://github.com/byme8/ZeroQL/wiki/Unity-setup)
 - [Queries and mutations](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations)
     - ["Lambda" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-lambda-syntax)
     - ["Request" like syntax](https://github.com/byme8/ZeroQL/wiki/Queries-and-mutations#graphql-request-syntax)
