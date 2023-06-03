@@ -110,8 +110,11 @@ However, it is possible to enable writing ZeroQL queries inside the Unity script
 4. Copy it to `` Assets/ZeroQL ``
 5. The compilation should fail.
 6. Open properties of the `` ZeroQL.SourceGenerators.dll `` and uncheck all target platforms as if you don't plan to use them.
+
 [[https://github.com/byme8/ZeroQL/wiki/assets/unity/unselect-platforms.png]]
+
 7. On the bottom, add the asset label  `` RoslynAnalyzer ``. 
+
 [[https://github.com/byme8/ZeroQL/wiki/assets/unity/add-roslyn-analyzer.png]]
 
 All compilation errors should go away, and you will be able to write ZeroQL queries in the Unity script project directly:
