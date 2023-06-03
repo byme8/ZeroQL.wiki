@@ -30,9 +30,9 @@ Next, open the QLClient.csproj file in your IDE. You may encounter some compilat
 
 To resolve these errors:
 
-1. Open the csproj file in a text editor and add the line <LangVersion>latestmajor</LangVersion> within the first PropertyGroup section. This action should eliminate most of the errors, except for one - the missing ModuleInitializer class.
+1. Open the csproj file in a text editor and add the line `` <LangVersion>latestmajor</LangVersion> ``` within the first `` PropertyGroup `` section. This action should eliminate most of the errors, except for one - the missing ModuleInitializer class.
 
-2. Open the zeroql.json file and insert the option "netstandardCompatibility": true.
+2. Open the `` zeroql.json `` file and insert the option `` "netstandardCompatibility": true ``.
 
 3. Regenerate the client using the following command:
 
