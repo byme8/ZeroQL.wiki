@@ -5,5 +5,6 @@
 - [Fragments](https://github.com/byme8/ZeroQL/wiki/Fragments)
 - [Interfaces](https://github.com/byme8/ZeroQL/wiki/Interfaces)
 - [Unions](https://github.com/byme8/ZeroQL/wiki/Unions)
+- [Scalars](https://github.com/byme8/ZeroQL/wiki/User-scalars)
 - [File uploads](https://github.com/byme8/ZeroQL/wiki/File-upload)
 - [Persisted queries](https://github.com/byme8/ZeroQL/wiki/Persisted-queries)
