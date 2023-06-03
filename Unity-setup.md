@@ -1,10 +1,10 @@
 Setup for Untiy is complicated because Unity build system doesn't work well with rest of the dotnet ecosystem. However, it is still possible to make it work.
 
-1. Create assembly definition and set name and root namespace. We need it because 'Assembly-CSharp' is not a valid namespace, and later on, the generation will fail.
+Create assembly definition and set name and root namespace. We need it because 'Assembly-CSharp' is not a valid namespace, and later on, the generation will fail.
 [[https://github.com/byme8/ZeroQL/wiki/assets/unity/assembly-definition.png]]
 [[https://github.com/byme8/ZeroQL/wiki/assets/unity/set-name-and-root-namespace.png]]
 
-2. Open the Unity project root folder(not `` Assets ``! Folder above). Open terminal there. Then create netstandard2.1 library and add ZeroQL to it:
+Open the Unity project root folder(not `` Assets ``! Folder above). Open terminal there. Then create netstandard2.1 library and add ZeroQL to it:
 ``` bash
 # add tools manifest
 dotnet new tool-manifest 
@@ -25,24 +25,27 @@ dotnet zeroql config init
 # generate client
 dotnet zeroql generate -c ./zeroql.json
 ```
-3. Open `` QLClient.csproj `` in your IDE. You will see that it fails to compile because of errors in `` Generete/GraphQL.g.cs ``. Open `` csporj `` in editor and add line `` <LangVersion>latestmajor</LangVersion> `` in first `` PropertyGroup ``. Most errors should go away except one. The class `` ModuleInitializer `` is missing.
-4. Open `` zeroql.json `` and add option `` "netstandardCompatibility": true ``. Regenerate client:
+Open `` QLClient.csproj `` in your IDE. You will see that it fails to compile because of errors in `` Generete/GraphQL.g.cs ``. 
+
+Open `` csporj `` in editor and add line `` <LangVersion>latestmajor</LangVersion> `` in first `` PropertyGroup ``. Most errors should go away except one. The class `` ModuleInitializer `` is missing.
+
+Open `` zeroql.json `` and add option `` "netstandardCompatibility": true ``. Regenerate client:
 ``` bash
 dotnet zeroql generate -c ./zeroql.json
 ```
 Now all compilation errors should go away.
 
 The next steps will export our `` QLClient `` to Unity.
-1. Change output and pushlish folder in `` csproj ``. Open it and add next lines in first property group:
+Change output and pushlish folder in `` csproj ``. Open it and add next lines in first property group:
 ``` xml
     <OutDir>../Assets/ZeroQL</OutDir>
     <PublishDir>../Assets/ZeroQL</PublishDir>
 ```
-2. Publish the class library:
+Publish the class library:
 ``` bash
 dotnet publish -c Release
 ```
-3. Open Unity editor. You should see a new folder `` ZeroQL ``, C# assemblies inside, and no compilation errors.
+Open Unity editor. You should see a new folder `` ZeroQL ``, C# assemblies inside, and no compilation errors.
 
 Now we have two options. 
 You can just start writing ZeroQL queries inside the class library. Then rebuild it to apply changes to the Unity project.
