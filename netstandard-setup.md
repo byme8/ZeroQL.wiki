@@ -1,35 +1,38 @@
-Setup for netstandard is pretty much the same as for .net core accept you need additionaly to install json package and enable dontnet standard compatibility.
+The setup for NetStandard is largely similar to that of .NET Core, with a few additional steps. Specifically, you will need to install the JSON package and enable .NET Standard compatibility.
 
-Then create netstandard2.1 library and add ZeroQL to it:
+Follow these steps to create a NetStandard2.1 library and add ZeroQL:
 ``` bash
-# add tools manifest
+# Begin by adding a tools manifest
 dotnet new tool-manifest 
-# add ZeroQL cli
+
+# Install the ZeroQL command-line interface (CLI)
 dotnet tool install ZeroQL.Cli 
-# create class library
+
+# Create a class library
 dotnet new classlib -f netstandard2.1 -o QLClient 
-# go to class library
+
+# Navigate into the new class library
 cd QLClient
-# add ZeroQL
+
+# Add ZeroQL to the class library
 dotnet add package ZeroQL 
-# add json serializer
+# Include the JSON serializer
 dotnet add package System.Text.Json
-# pull schema
+# Retrieve the schema
 dotnet zeroql schema pull --url http://localhost:10000/graphql
-# create ZeroQL config 
+# Initialize ZeroQL configuration 
 dotnet zeroql config init
-# generate client
+# Generate the client
 dotnet zeroql generate -c ./zeroql.json
 ```
 
-Open `` QLClient.csproj `` in your IDE. You will see that it fails to compile because of errors in `` Generete/GraphQL.g.cs ``. 
+Next, open the QLClient.csproj file in your IDE. You may encounter some compilation errors due to issues in Generate/GraphQL.g.cs.
 
-Open `` csporj `` in editor and add line `` <LangVersion>latestmajor</LangVersion> `` in first `` PropertyGroup ``. Most errors should go away except one. The class `` ModuleInitializer `` is missing.
+To resolve these errors:
+    1. Open the csproj file in a text editor and add the line <LangVersion>latestmajor</LangVersion> within the first PropertyGroup section. This action should eliminate most of the errors, except for one - the missing ModuleInitializer class.
 
-Open `` zeroql.json `` and add option `` "netstandardCompatibility": true ``. Regenerate client:
-``` bash
-dotnet zeroql generate -c ./zeroql.json
-```
+    2. Open the zeroql.json file and insert the option "netstandardCompatibility": true.
 
-Now all compilation errors should go away and you are ready to use the ZeroQL. 
-This setup has been tested for .Net Framework and Xamarin apps.
+    3. Regenerate the client using the following command:
+
+With this, all the compilation errors should be resolved, and you should be able to use ZeroQL. This setup process has been successfully tested with .NET Framework and Xamarin applications.
