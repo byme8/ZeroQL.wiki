@@ -35,5 +35,8 @@ To resolve these errors:
 2. Open the `` zeroql.json `` file and insert the option `` "netstandardCompatibility": true ``.
 
 3. Regenerate the client using the following command:
+```
+dotnet zeroql generate -c ./zeroql.json
+```
 
 With this, all the compilation errors should be resolved, and you should be able to use ZeroQL. This setup process has been successfully tested with .NET Framework and Xamarin applications.
