@@ -1,5 +1,5 @@
-With ZeroQL you can map GraphQL scalars into C# classes. There two ways to do it.
-First one, just generate ZeroQL GraphQL client. By default, all custom scalars will be mapped into stub like that:
+With ZeroQL, you can map GraphQL scalars into C# classes. There are two ways to do it.
+First, just generate a ZeroQL GraphQL client. By default, all custom scalars will be mapped into stubs like that:
 ``` csharp
 public sealed record Instant : ZeroQLScalar
 {
@@ -16,7 +16,7 @@ public sealed record Instant : ZeroQLScalar
     public static implicit operator string (Instant scalar) => scalar.Value;
 }
 ```
-If you don't have any special requriemnts for a scalar then this way is for you.
+If you don't have any special requirements for a scalar, then this way is for you.
 
 The second way allows you to define complex mappings for your scalars. 
 For example, we have a schema with scalar `` Instant ``:
@@ -33,7 +33,7 @@ type Query {
 scalar Instant
 ```
 
-We can create a C# class, JSON serializer, and add mopping for it:
+We can create a C# class and JSON serializer and add mapping for it:
 ``` csharp
 public class Instant
 {
@@ -60,7 +60,7 @@ public static class Module
     [ModuleInitializer]
     public static void Initialize()
     {
-        // dont forget to add serializer to ZeroQL json options
+        // don't forget to add serializer to ZeroQL json options
         ZeroQLJsonOptions.Configure(o => o.Converters.Add(new InstantConverter()));
     }
 }
